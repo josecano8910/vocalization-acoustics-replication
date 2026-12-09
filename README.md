@@ -1,6 +1,7 @@
 # Multi-Modal Vocalization Segmentation & Autonomic Heart-Rate Alignment
 
-[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25022678)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25022678.svg)](https://doi.org/10.5281/zenodo.25022678)
+
 
 
 An open-source, two-stage Python pipeline for automated syllable segmentation, fundamental frequency ($F_0$) extraction, and event-locked alignment with continuous autonomic heart-rate (BPM) signals.
