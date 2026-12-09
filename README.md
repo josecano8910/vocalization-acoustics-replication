@@ -18,3 +18,9 @@ An open-source, two-stage Python pipeline for automated syllable segmentation, f
 
 ## How to Run
 Click either **Open Notebook** link above to view the rendered code and plots on GitHub, then click the **Open in Colab** button at the top of the notebook to execute the pipeline in your browser.
+
+## Limitations & Future Directions
+
+- **Synthetic Benchmark Signals:** This pipeline currently uses synthetically generated multi-syllable vocal bouts and simulated 10 Hz heart-rate trajectories to validate segmentation accuracy and event-locked alignment prior to empirical deployment.
+- **Acoustic Noise & Background Interference:** Real-world recordings (particularly in naturalistic or developmental settings) contain environmental noise, overlapping vocalizations, and amplitude clipping that require adaptive spectral gating or manual boundary verification beyond fixed RMS energy thresholding (`top_db=25`).
+- **Continuous Heart-Rate Sampling vs. Raw ECG:** Stage 2 operates on pre-interpolated 10 Hz heart-rate (BPM) time series rather than raw electrocardiography (ECG) R-peaks. Future updates will integrate raw waveform peak detection and respiratory sinus arrhythmia (RSA) control.
